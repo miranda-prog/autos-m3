@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario - AutoVentas M3</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <header class="main-header">
+      <div class="logo-bar">
+        <a href="index.html">
+        <img src="logo.png" alt="AutoVentas M3 Logo" class="logo-animado"></a>
+        <h1>AUTOVENTAS <span class="brand-yellow">M3</span></h1>
+        <button id="hamburger" class="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="inventario.html" class="active">Inventario</a>
+        <a href="sobre--nosotros.html">Sobre Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+         <div class="buscador-container">
+            <div class="buscador-item">
+                <span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" id="buscador" placeholder="Buscar modelo...">
+            </div>
+            <div class="buscador-item">
+                <span class="icon"><i class="fa-solid fa-car"></i></span>
+                <select id="marca">
+                  <option value="">Marca</option>
+                  <option value="Jeep">Jeep</option>
+                  <option value="Mazda">Mazda</option>
+                  <option value="Chevrolet">Chevrolet</option>
+                  <option value="Toyota">Toyota</option>
+                  <option value="Hyundai">Hyundai</option>
+                  <option value="Honda">Honda</option>
+                  <option value="Kia">Kia</option>
+                </select>
+            </div>
+            <div class="buscador-item">
+                <span class="icon"><i class="fa-solid fa-gears"></i></span>
+                <select id="transmision">
+                  <option value="">Transmisión</option>
+                  <option value="Automática">Automática</option>
+                  <option value="Manual">Manual</option>
+                </select>
+            </div>
+            <div class="buscador-item">
+                 <span class="icon"><i class="fa-solid fa-tag"></i></span>
+                <input type="text" id="precioMin" placeholder="Precio mín.">
+            </div>
+            <div class="buscador-item">
+                 <span class="icon"><i class="fa-solid fa-tag"></i></span>
+                <input type="text" id="precioMax" placeholder="Precio máx.">
+            </div>
+        </div>
+        <div id="no-results" class="no-results hide">
+          <button onclick="resetBuscador()">
+            <i class="fa-solid fa-circle-xmark"></i> No se encontraron resultados. <span>Restablecer</span>
+          </button>
+        </div>
+
+        <section class="inventario-listado">
+            <h1>Inventario Completo</h1>
+            <div class="autos-grid">
+                <div class="auto-card" data-marca="jeep" data-modelo="jeep wrangler sport 2014" data-precio="160000">
+                    <div class="card-img-wrap">
+                        <img src="assets/Jeep Wrangler/jeep7.jpeg" alt="Jeep">
+                        <span class="card-label oferta">¡Oferta!</span>
+                    </div>
+                    <h3>Jeep Wrangler Sport 2014</h3>
+                    <p class="precio">Q.160,000</p>
+                    <a href="auto.html?id=jeep-wrangler" class="btn-card">Ver Más</a>
+                </div>
+                <div class="auto-card" data-marca="hyundai" data-modelo="hyundai tucson" data-precio="99000">
+                    <div class="card-img-wrap">
+                        <img src="assets/tucson/01.jpeg" alt="Hyundai Tucson">
+                        <span class="card-label oferta">¡Oferta!</span>
+                    </div>
+                    <h3>Hyundai Tucson</h3>
+                    <p class="precio">Q.99,000</p>
+                    <a href="auto.html?id=hyundai-tucson" class="btn-card">Ver Más</a>
+                </div>
+                <div class="auto-card" data-marca="mazda" data-modelo="mazda cx-5 2014" data-precio="80000">
+                    <div class="card-img-wrap">
+                        <img src="mazda c5.jpg" alt="Mazda CX-5">
+                        <span class="card-label destacado">Destacado</span>
+                    </div>
+                    <h3>Mazda Cx-5 2014</h3>
+                    <p class="precio">Q.80,000</p>
+                    <a href="auto.html?id=mazda-cx5-2014" class="btn-card">Ver Más</a>
+                </div>
+                <div class="auto-card" data-marca="chevrolet" data-modelo="chevrolet captiva" data-precio="135000">
+                    <div class="card-img-wrap">
+                        <img src="chevy.jpg" alt="Chevrolet Captiva">
+                    </div>
+                    <h3>Chevrolet Captiva</h3>
+                    <p class="precio">Q.135,000</p>
+                    <a href="auto.html?id=chevrolet-captiva" class="btn-card">Ver Más</a>
+                </div>
+                <div class="auto-card" data-marca="toyota" data-modelo="toyota rav-4" data-precio="70000">
+                    <div class="card-img-wrap">
+                        <img src="rav-4.jpg" alt="Toyota Rav-4">
+                    </div>
+                    <h3>Toyota Rav-4</h3>
+                    <p class="precio">Q.70,000</p>
+                    <a href="auto.html?id=toyota-rav4" class="btn-card">Ver Más</a>
+                </div>
+                <div class="auto-card" data-marca="honda" data-modelo="honda cr-v" data-precio="45000">
+                    <div class="card-img-wrap">
+                        <img src="crv.jpg" alt="Honda CR-V">
+                    </div>
+                    <h3>Honda Cr-v</h3>
+                    <p class="precio">Q.45,000</p>
+                    <a href="auto.html?id=honda-crv" class="btn-card">Ver Más</a>
+                </div>
+                <div class="auto-card" data-marca="mazda" data-modelo="mazda 2" data-precio="43500">
+                    <div class="card-img-wrap">
+                        <img src="mazda 2.jpg" alt="Mazda 2">
+                    </div>
+                    <h3>Mazda 2</h3>
+                    <p class="precio">Q.43,500</p>
+                    <a href="auto.html?id=mazda-2" class="btn-card">Ver Más</a>
+                </div>
+                <div class="auto-card" data-marca="kia" data-modelo="kia accent" data-precio="39000">
+                    <div class="card-img-wrap">
+                        <img src="ACCENT.jpg" alt="Kia Accent">
+                    </div>
+                    <h3>Kia Accent</h3>
+                    <p class="precio">Q.39,000</p>
+                    <a href="auto.html?id=kia-accent" class="btn-card">Ver Más</a>
+                </div>
+                <div class="auto-card" data-marca="mazda" data-modelo="mazda cx-5 2019" data-precio="105000">
+                    <div class="card-img-wrap">
+                        <img src="mazda.jpg" alt="Mazda CX-5 2019">
+                         <span class="card-label oferta">¡Oferta!</span>
+                    </div>
+                    <h3>Mazda Cx-5 2019</h3>
+                    <p class="precio">Q.105,000</p>
+                    <a href="auto.html?id=mazda-cx5-2019" class="btn-card">Ver Más</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <span>&copy; 2025 AutoVentas M3</span>
+            <div class="redes">
+                <a href="https://www.facebook.com/profile.php?id=61569351009184" target="_blank">Facebook</a>
+                <a href="https://www.tiktok.com/@auto.ventas.m3?lang=es" target="_blank">TikTok</a>
+                <a href="https://api.whatsapp.com/send?phone=50237877930" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

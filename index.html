@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoVentas M3 | Inicio</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   <header class="main-header">
+      <div class="logo-bar">
+        <a href="index.html">
+        <img src="assets/Jeep Wrangler/logo.png" alt="AutoVentas M3 Logo" class="logo-animado"></a>
+        <h1>AUTOVENTAS <span class="brand-yellow">M3</span></h1>
+        <button id="hamburger" class="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="menu">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="inventario.html">Inventario</a>
+        <a href="sobre--nosotros.html">Sobre Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </header>
+   
+    <!-- HERO BANNER -->
+    <section class="hero-slider">
+      <div class="slider-container">
+        <div class="slider-slides">
+            <img src="baner 2.png" alt="Auto gris en el concesionario" class="slide active">
+            <img src="assets/sobrenosotros1.jpg" alt="Detalle del frente de un auto" class="slide">
+            <img src="assets/palanca.jpg" alt="Auto en la carretera" class="slide">
+            <img src="assets/estacionamiento.jpg" alt="Un cliente recibe las llaves del auto" class="slide">
+            <img src="assets/boton2.jpg" alt="Un cliente recibe las llaves del auto" class="slide">
+        </div>
+      </div>
+      <div class="hero-banner-content">
+        <h2 class="hero-title-main">AUTOVENTAS <span class="brand-yellow">M3</span></h2>
+        <p class="hero-subtitle">¡Encuentra el auto perfecto para ti!</p>
+        <a href="inventario.html" class="btn-hero">Ver Inventario</a>
+      </div>
+    </section>
+
+    <main>
+        <section class="inventario-destacado">
+            <h2>Explora Nuestro Inventario</h2>
+            <div class="autos-grid">
+                <div class="auto-card">
+                    <div class="card-img-wrap">
+                        <img src="assets/Jeep Wrangler/jeep01.webp" alt="Jeep Wrangler">
+                        <span class="card-label oferta">¡Oferta!</span>
+                    </div>
+                    <h3>Jeep Wrangler</h3>
+                    <p class="precio">Q.160,000</p>
+                    <a href="auto.html?id=jeep-wrangler" class="btn-card">Ver Detalles</a>
+                </div>
+                <div class="auto-card">
+                    <div class="card-img-wrap">
+                        <img src="assets/tucson/01.webp" alt="Hyundai Tucson">
+                    </div>
+                    <h3>Hyundai Tucson</h3>
+                    <p class="precio">Q.99,000</p>
+                    <a href="auto.html?id=hyundai-tucson" class="btn-card">Ver Detalles</a>
+                </div>
+                <div class="auto-card">
+                    <div class="card-img-wrap">
+                        <img src="mazda.jpg" alt="Mazda Cx-5">
+                        <span class="card-label destacado">Destacado</span>
+                    </div>
+                    <h3>Mazda Cx-5</h3>
+                    <p class="precio">Q.105,000</p>
+                    <a href="inventario.html" class="btn-card">Ver Detalles</a>
+                </div>
+                <div class="auto-card">
+                    <div class="card-img-wrap">
+                        <img src="ACCENT.jpg" alt="Kia Accent">
+                    </div>
+                    <h3>Kia Accent</h3>
+                    <p class="precio">Q.39,000</p>
+                    <a href="inventario.html" class="btn-card">Ver Detalles</a>
+                </div>
+                <div class="auto-card">
+                    <div class="card-img-wrap">
+                        <img src="rav-4.jpg" alt="Toyota Rav4">
+                    </div>
+                    <h3>Toyota Rav-4</h3>
+                    <p class="precio">Q.70,000</p>
+                    <a href="inventario.html" class="btn-card">Ver Detalles</a>
+                </div>
+               <div class="auto-card">
+                    <div class="card-img-wrap">
+                        <img src="mazda 2.jpg" alt="Mazda 2">
+                    </div>
+                    <h3>Mazda 2</h3>
+                    <p class="precio">Q.43,500</p>
+                    <a href="inventario.html" class="btn-card">Ver Detalles</a>
+                     <span class="card-label vendido">¡VENDIDO!</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <span>&copy; 2025 AutoVentas M3</span>
+            <div class="redes">
+                <a href="https://www.facebook.com/profile.php?id=61569351009184" target="_blank">Facebook</a>
+                <a href="https://www.tiktok.com/@auto.ventas.m3?lang=es" target="_blank">TikTok</a>
+                <a href="https://api.whatsapp.com/send?phone=50237877930" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Auto | AutoVentas M3</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo-bar">
+            <a href="index.html"><img src="logo.png" alt="AutoVentas M3 Logo"></a>
+            <h1>AUTOVENTAS <span class="brand-yellow">M3</span></h1>
+            <button id="hamburger" class="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+        </div>
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="inventario.html" class="active">Inventario</a>
+            <a href="sobre--nosotros.html">Sobre Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="detalle-visual">
+            <!-- Columna Izquierda: Galería -->
+            <div class="gallery-container">
+                <div class="swiper">
+                    <div class="swiper-wrapper" id="swiper-images">
+                        <!-- Las imágenes se insertan aquí -->
+                    </div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <div class="thumbs-gallery" id="thumbs-gallery">
+                    <!-- Las miniaturas se insertan aquí -->
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Información -->
+            <div class="info-container">
+                <a href="inventario.html" class="btn-volver">← Volver al Inventario</a>
+                <h2 id="auto-name">Cargando...</h2>
+                <div class="ficha-visual" id="ficha-tecnica">
+                    <!-- La ficha técnica se inserta aquí -->
+                </div>
+                <div class="desc-auto" id="auto-description">
+                    <!-- La descripción se inserta aquí -->
+                </div>
+                <div class="info-contacto">
+                     <h3>¿Interesado? ¡Habla con un asesor!</h3>
+                     <span>Asesor: Humberto López</span>
+                     <a class="btn-contactar" href="https://api.whatsapp.com/send?phone=50237877930" target="_blank">
+                        Contactar por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span>&copy; 2025 AutoVentas M3</span>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="cars.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
